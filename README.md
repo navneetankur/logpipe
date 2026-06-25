@@ -14,4 +14,4 @@ sway | logpipe svlogd -ttt ~/.cache/svlogd/sway
 # except shell wil not be kept running
 ```
 
-Main use is, prevent one extra pip presest in systed service which is of shell. And to keep the MAINPID belonging to actual process rather than shell.
+Main use is, prevent one extra pid presest in systed service which is of shell. And to keep the MAINPID belonging to actual process rather than shell.
